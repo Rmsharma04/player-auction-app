@@ -1,5 +1,5 @@
 :HL["/player-auction-app/_next/static/chunks/1zlxjaangtav2.css","style"]
 :HC["/",""]
-:HL["/player-auction-app/_next/static/chunks/1c8w6ihi4_q68.css","style"]
+:HL["/player-auction-app/_next/static/chunks/0ii7l5p7bf3j4.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"gTl9_ZQpeghkqX6LUcjk9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"3Zqgr3jDac1bLzEcCwAGx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

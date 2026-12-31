@@ -3,4 +3,4 @@
 :HL["/player-auction-app/_next/static/chunks/1gebql5x3c_tn.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"auctions","h":96,"c":"$Q2"}]]
-0:{"b":"gTl9_ZQpeghkqX6LUcjk9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"3Zqgr3jDac1bLzEcCwAGx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
